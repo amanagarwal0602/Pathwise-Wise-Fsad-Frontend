@@ -24,7 +24,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.68251"
+    "createdAt" : "2026-04-08T09:20:24.250231"
   }, {
     "id" : 2,
     "name" : "Career Coordinator",
@@ -50,7 +50,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.752123"
+    "createdAt" : "2026-04-08T09:20:24.321011"
   }, {
     "id" : 3,
     "name" : "Student Verifier 1",
@@ -76,7 +76,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : "student",
-    "createdAt" : "2026-04-08T01:56:45.757134"
+    "createdAt" : "2026-04-08T09:20:24.326006"
   }, {
     "id" : 4,
     "name" : "Student Verifier 2",
@@ -102,7 +102,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : "student",
-    "createdAt" : "2026-04-08T01:56:45.765135"
+    "createdAt" : "2026-04-08T09:20:24.330008"
   }, {
     "id" : 5,
     "name" : "Mentor Verifier 3",
@@ -128,7 +128,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : "mentor",
-    "createdAt" : "2026-04-08T01:56:45.771336"
+    "createdAt" : "2026-04-08T09:20:24.339005"
   }, {
     "id" : 6,
     "name" : "Mentor Verifier 4",
@@ -154,14 +154,14 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : "mentor",
-    "createdAt" : "2026-04-08T01:56:45.778355"
+    "createdAt" : "2026-04-08T09:20:24.344011"
   }, {
     "id" : 7,
     "name" : "Tech Mentor",
     "username" : "tm",
     "email" : "tech.mentor@pathwise.com",
     "role" : "counsellor",
-    "status" : "pending_verification",
+    "status" : "verified",
     "college" : "IIT Bombay",
     "branch" : "Computer Science & Engineering",
     "year" : "Graduate",
@@ -180,7 +180,7 @@
     "rating" : 4.8,
     "reviewCount" : 24,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.785351"
+    "createdAt" : "2026-04-08T09:20:24.349009"
   }, {
     "id" : 8,
     "name" : "Business Mentor",
@@ -206,7 +206,7 @@
     "rating" : 4.6,
     "reviewCount" : 18,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.793627"
+    "createdAt" : "2026-04-08T09:20:24.357015"
   }, {
     "id" : 9,
     "name" : "Health Mentor",
@@ -232,7 +232,7 @@
     "rating" : 4.9,
     "reviewCount" : 31,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.799715"
+    "createdAt" : "2026-04-08T09:20:24.362008"
   }, {
     "id" : 10,
     "name" : "Arts Mentor",
@@ -258,7 +258,7 @@
     "rating" : 4.7,
     "reviewCount" : 22,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.806716"
+    "createdAt" : "2026-04-08T09:20:24.368053"
   }, {
     "id" : 11,
     "name" : "Student 1",
@@ -284,7 +284,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.813771",
+    "createdAt" : "2026-04-08T09:20:24.372005",
     "studentStatus" : "pending_verification"
   }, {
     "id" : 12,
@@ -311,8 +311,8 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.81977",
-    "studentStatus" : "active"
+    "createdAt" : "2026-04-08T09:20:24.378027",
+    "studentStatus" : "pending_verification"
   }, {
     "id" : 13,
     "name" : "Aman Agarwal",
@@ -338,7 +338,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.826077",
+    "createdAt" : "2026-04-08T09:20:24.385025",
     "studentStatus" : "pending_verification"
   }, {
     "id" : 14,
@@ -346,7 +346,7 @@
     "username" : "aman",
     "email" : "aman@gmail.com",
     "role" : "student",
-    "status" : "pending_verification",
+    "status" : "verified",
     "college" : "KLU",
     "branch" : "CSE",
     "year" : "2",
@@ -356,17 +356,17 @@
     "studentId" : "2400030214",
     "idProofType" : "College ID Card",
     "guidanceStage" : "initial",
-    "assignedCounsellor" : null,
+    "assignedCounsellor" : 7,
     "assessmentCompleted" : false,
-    "assessmentSkipped" : false,
+    "assessmentSkipped" : true,
     "flagged" : false,
     "flagReason" : null,
     "specialization" : null,
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.832074",
-    "studentStatus" : "pending_verification"
+    "createdAt" : "2026-04-08T09:20:24.390029",
+    "studentStatus" : "verified"
   }, {
     "id" : 15,
     "name" : "Demo Student",
@@ -392,14 +392,180 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T01:56:45.836074",
+    "createdAt" : "2026-04-08T09:20:24.394562",
     "studentStatus" : "active"
+  }, {
+    "id" : 16,
+    "name" : "Suhani Parashar",
+    "username" : "suhani",
+    "email" : "suhani@gmail.com",
+    "role" : "student",
+    "status" : "verified",
+    "college" : "klu",
+    "branch" : "cse",
+    "year" : "2",
+    "careerGoals" : "Suhani career goals",
+    "achievements" : "suhani achievements",
+    "phoneNumber" : "7878530298",
+    "studentId" : "2400033073",
+    "idProofType" : "College ID Card",
+    "guidanceStage" : "initial",
+    "assignedCounsellor" : 7,
+    "assessmentCompleted" : true,
+    "assessmentSkipped" : false,
+    "flagged" : false,
+    "flagReason" : null,
+    "specialization" : null,
+    "rating" : 0,
+    "reviewCount" : 0,
+    "evaluatorType" : null,
+    "createdAt" : "2026-04-08T09:24:56.133228",
+    "studentStatus" : "verified"
   } ],
-  "meetings" : [ ],
+  "meetings" : [ {
+    "id" : 1,
+    "studentId" : 16,
+    "counsellorId" : 7,
+    "title" : "meeting 1",
+    "description" : "Title: meeting 1\nDate: 2026-04-08\nTime: 10:00 AM\nLink: https://meeting.com\nPlatform: zoom\nMeeting ID: 1334\nPassword: abcd",
+    "scheduledTime" : "2026-04-08T10:00:00",
+    "duration" : 30,
+    "status" : "scheduled",
+    "meetingLink" : "https://meeting.com",
+    "notes" : null,
+    "createdAt" : "2026-04-08T09:30:05.4832914",
+    "updatedAt" : "2026-04-08T09:30:05.4832914",
+    "date" : "2026-04-08",
+    "time" : "10:00",
+    "participants" : [ 16 ]
+  }, {
+    "id" : 1775620827887,
+    "studentId" : 16,
+    "counsellorId" : 7,
+    "topic" : "doubt",
+    "date" : "2026-04-09",
+    "time" : "12:00",
+    "status" : "approved",
+    "createdAt" : "2026-04-08T04:00:27.887Z"
+  }, {
+    "id" : 2,
+    "studentId" : 16,
+    "counsellorId" : 7,
+    "title" : "doubt",
+    "description" : "Title: doubt\nDate: 2026-04-09\nTime: 12:00 PM\nLink: https://hbh\nPlatform: jhbj\nMeeting ID: hjbj`\nPassword: hbjnkm",
+    "scheduledTime" : "2026-04-09T12:00:00",
+    "duration" : 30,
+    "status" : "scheduled",
+    "meetingLink" : "https://hbh",
+    "notes" : null,
+    "createdAt" : "2026-04-08T09:30:47.286225",
+    "updatedAt" : "2026-04-08T09:30:47.286225",
+    "date" : "2026-04-09",
+    "time" : "12:00",
+    "participants" : [ 16 ]
+  }, {
+    "id" : 1775625943483,
+    "studentId" : 14,
+    "counsellorId" : 7,
+    "topic" : "doubt",
+    "date" : "2026-04-08",
+    "time" : "12:00",
+    "status" : "pending",
+    "createdAt" : "2026-04-08T05:25:43.483Z"
+  } ],
   "groups" : [ ],
-  "testResults" : [ ],
-  "interestAssessments" : [ ],
+  "testResults" : [ {
+    "id" : 1775620589568,
+    "studentId" : 16,
+    "answers" : {
+      "11" : [ 3 ]
+    },
+    "categoryCounts" : {
+      "technical" : 0,
+      "creative" : 0,
+      "analytical" : 0,
+      "social" : 1,
+      "leadership" : 0,
+      "teamwork" : 0,
+      "independent" : 0,
+      "risk_taker" : 0,
+      "risk_averse" : 0,
+      "balanced" : 0
+    },
+    "topCategory" : "social",
+    "recommendedCareers" : [ "Career Counsellor", "HR Manager", "Teacher", "Social Worker", "Public Relations", "Healthcare Professional", "Psychologist", "NGO Manager" ],
+    "completedAt" : "2026-04-08T03:56:29.568Z"
+  } ],
+  "interestAssessments" : [ {
+    "id" : 1775620589567,
+    "studentId" : 16,
+    "answers" : {
+      "11" : [ 3 ]
+    },
+    "sectionScores" : {
+      "Communication Preference" : {
+        "total" : 1,
+        "traits" : {
+          "social" : 1
+        }
+      }
+    },
+    "dominantTraits" : [ {
+      "trait" : "social",
+      "count" : 1,
+      "percentage" : 7
+    }, {
+      "trait" : "technical",
+      "count" : 0,
+      "percentage" : 0
+    }, {
+      "trait" : "creative",
+      "count" : 0,
+      "percentage" : 0
+    } ],
+    "suggestedFields" : [ {
+      "field" : "Counselling",
+      "count" : 1,
+      "percentage" : 7
+    } ],
+    "personalityInsights" : [ "You are people-oriented and excel in roles involving human interaction." ],
+    "completedAt" : "2026-04-08T03:56:29.567Z"
+  } ],
   "studentNotes" : [ ],
-  "counsellorRecommendations" : [ ],
-  "verificationRequests" : [ ]
+  "counsellorRecommendations" : [ {
+    "studentId" : 16,
+    "recommendations" : [ {
+      "counsellorId" : 9,
+      "counsellorName" : "Health Mentor",
+      "specialization" : "Medical",
+      "matchScore" : 10,
+      "matchReasons" : [ "Available capacity" ],
+      "currentStudentCount" : 0,
+      "isAvailable" : true
+    }, {
+      "counsellorId" : 10,
+      "counsellorName" : "Arts Mentor",
+      "specialization" : "Arts",
+      "matchScore" : 10,
+      "matchReasons" : [ "Available capacity" ],
+      "currentStudentCount" : 0,
+      "isAvailable" : true
+    } ],
+    "generatedAt" : "2026-04-08T03:56:29.568Z"
+  } ],
+  "verificationRequests" : [ {
+    "id" : 1775620564933,
+    "studentId" : 16,
+    "evaluatorId" : 3,
+    "action" : "approved",
+    "notes" : "",
+    "timestamp" : "2026-04-08T03:56:04.933Z"
+  }, {
+    "id" : 1775625809140,
+    "studentId" : 14,
+    "evaluatorId" : 3,
+    "action" : "approved",
+    "notes" : "",
+    "timestamp" : "2026-04-08T05:23:29.140Z"
+  } ]
 }
