@@ -24,7 +24,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.250231"
+    "createdAt" : "2026-04-11T13:33:57.458751"
   }, {
     "id" : 2,
     "name" : "Career Coordinator",
@@ -50,7 +50,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.321011"
+    "createdAt" : "2026-04-11T13:33:57.570244"
   }, {
     "id" : 3,
     "name" : "Student Verifier 1",
@@ -76,7 +76,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : "student",
-    "createdAt" : "2026-04-08T09:20:24.326006"
+    "createdAt" : "2026-04-11T13:33:57.578373"
   }, {
     "id" : 4,
     "name" : "Student Verifier 2",
@@ -102,7 +102,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : "student",
-    "createdAt" : "2026-04-08T09:20:24.330008"
+    "createdAt" : "2026-04-11T13:33:57.589639"
   }, {
     "id" : 5,
     "name" : "Mentor Verifier 3",
@@ -128,7 +128,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : "mentor",
-    "createdAt" : "2026-04-08T09:20:24.339005"
+    "createdAt" : "2026-04-11T13:33:57.602819"
   }, {
     "id" : 6,
     "name" : "Mentor Verifier 4",
@@ -154,14 +154,14 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : "mentor",
-    "createdAt" : "2026-04-08T09:20:24.344011"
+    "createdAt" : "2026-04-11T13:33:57.611827"
   }, {
     "id" : 7,
     "name" : "Tech Mentor",
     "username" : "tm",
     "email" : "tech.mentor@pathwise.com",
     "role" : "counsellor",
-    "status" : "verified",
+    "status" : "pending_verification",
     "college" : "IIT Bombay",
     "branch" : "Computer Science & Engineering",
     "year" : "Graduate",
@@ -180,7 +180,7 @@
     "rating" : 4.8,
     "reviewCount" : 24,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.349009"
+    "createdAt" : "2026-04-11T13:33:57.620752"
   }, {
     "id" : 8,
     "name" : "Business Mentor",
@@ -206,7 +206,7 @@
     "rating" : 4.6,
     "reviewCount" : 18,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.357015"
+    "createdAt" : "2026-04-11T13:33:57.629314"
   }, {
     "id" : 9,
     "name" : "Health Mentor",
@@ -232,7 +232,7 @@
     "rating" : 4.9,
     "reviewCount" : 31,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.362008"
+    "createdAt" : "2026-04-11T13:33:57.637624"
   }, {
     "id" : 10,
     "name" : "Arts Mentor",
@@ -258,7 +258,7 @@
     "rating" : 4.7,
     "reviewCount" : 22,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.368053"
+    "createdAt" : "2026-04-11T13:33:57.644924"
   }, {
     "id" : 11,
     "name" : "Student 1",
@@ -284,7 +284,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.372005",
+    "createdAt" : "2026-04-11T13:33:57.652531",
     "studentStatus" : "pending_verification"
   }, {
     "id" : 12,
@@ -311,8 +311,8 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.378027",
-    "studentStatus" : "pending_verification"
+    "createdAt" : "2026-04-11T13:33:57.662888",
+    "studentStatus" : "active"
   }, {
     "id" : 13,
     "name" : "Aman Agarwal",
@@ -338,7 +338,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.385025",
+    "createdAt" : "2026-04-11T13:33:57.672808",
     "studentStatus" : "pending_verification"
   }, {
     "id" : 14,
@@ -356,7 +356,7 @@
     "studentId" : "2400030214",
     "idProofType" : "College ID Card",
     "guidanceStage" : "initial",
-    "assignedCounsellor" : 7,
+    "assignedCounsellor" : 9,
     "assessmentCompleted" : false,
     "assessmentSkipped" : true,
     "flagged" : false,
@@ -365,7 +365,7 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.390029",
+    "createdAt" : "2026-04-11T13:33:57.680258",
     "studentStatus" : "verified"
   }, {
     "id" : 15,
@@ -392,35 +392,8 @@
     "rating" : 0,
     "reviewCount" : 0,
     "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:20:24.394562",
+    "createdAt" : "2026-04-11T13:33:57.685986",
     "studentStatus" : "active"
-  }, {
-    "id" : 16,
-    "name" : "Suhani Parashar",
-    "username" : "suhani",
-    "email" : "suhani@gmail.com",
-    "role" : "student",
-    "status" : "verified",
-    "college" : "klu",
-    "branch" : "cse",
-    "year" : "2",
-    "careerGoals" : "Suhani career goals",
-    "achievements" : "suhani achievements",
-    "phoneNumber" : "7878530298",
-    "studentId" : "2400033073",
-    "idProofType" : "College ID Card",
-    "guidanceStage" : "initial",
-    "assignedCounsellor" : 7,
-    "assessmentCompleted" : true,
-    "assessmentSkipped" : false,
-    "flagged" : false,
-    "flagReason" : null,
-    "specialization" : null,
-    "rating" : 0,
-    "reviewCount" : 0,
-    "evaluatorType" : null,
-    "createdAt" : "2026-04-08T09:24:56.133228",
-    "studentStatus" : "verified"
   } ],
   "meetings" : [ {
     "id" : 1,
@@ -567,5 +540,12 @@
     "action" : "approved",
     "notes" : "",
     "timestamp" : "2026-04-08T05:23:29.140Z"
+  }, {
+    "id" : 1775894675549,
+    "studentId" : 14,
+    "evaluatorId" : 3,
+    "action" : "approved",
+    "notes" : "",
+    "timestamp" : "2026-04-11T08:04:35.549Z"
   } ]
 }
